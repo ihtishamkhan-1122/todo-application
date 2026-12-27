@@ -268,3 +268,48 @@ h2 {
 }
 
 
+/* =========================================
+   PART 3: RESPONSIVE DESIGN (Commit #3)
+   ========================================= */
+
+@media (max-width: 768px) {
+  /* Stack form fields vertically on small screens */
+  .task-form {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .btn-add {
+    width: 100%;
+  }
+
+  /* Stack task item details cleanly */
+  .task-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .task-meta {
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding-top: 0.5rem;
+    border-top: 1px solid #e2e8f0;
+  }
+}
+
+@media (max-width: 480px) {
+  .app-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .filter-buttons {
+    justify-content: space-between;
+  }
+
+  .filter-btn {
+    flex: 1;
+    text-align: center;
+    padding: 0.5rem 0.5rem;
+  }
+}
